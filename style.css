@@ -38,4 +38,6 @@ footer{background:var(--choc);color:#f3dcd6;text-align:center;padding:20px}
  .menu-btn{display:block}
  nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:10px 5%}
  .open nav{display:flex}nav a{margin:10px 0}
+ .hero-img span,.gallery span{display:none}
+
 }
