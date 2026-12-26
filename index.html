@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cake Queen | Cakes for Every Occasion</title>
+<meta name="description" content="Cake Queen: birthday, wedding, custom and all types of cakes. Order on WhatsApp.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">🎂 Cake Queen</a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.body.classList.toggle('open')">☰</button>
+  <nav>
+    <a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a><a href="#order">Order</a><a href="#location">Location</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="tag">Freshly baked with love</p>
+    <h1>Cake Queen</h1>
+    <p class="lead">All types of cakes for birthdays, weddings, anniversaries and every sweet moment.</p>
+    <a class="btn" href="#order">Order Now</a>
+    <a class="btn ghost" href="#menu">See Menu</a>
+  </div>
+  <div class="hero-img" style="background-image:url(images/cake2.jpg)"><span>🎂</span></div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2><div class="line"></div>
+  <p class="wide">Cake Queen bakes fresh cakes of every kind: birthday, wedding, custom designs, cupcakes and more. We use quality ingredients and make every cake to your taste and budget. [Edit: add your story, years of experience and specialties.]</p>
+</section>
+
+<section id="menu" class="section alt">
+  <h2>Menu & Prices</h2><div class="line"></div>
+  <p class="note">Prices are sample values. Please replace them with your own.</p>
+  <div class="grid cards">
+    <div class="card"><h3>Birthday Cakes</h3><p>Chocolate, vanilla, butterscotch, black forest</p><b>from ₹500 / kg</b></div>
+    <div class="card"><h3>Wedding & Tier Cakes</h3><p>Designer multi-tier cakes</p><b>from ₹1500 / kg</b></div>
+    <div class="card"><h3>Custom & Photo Cakes</h3><p>Theme, character and photo cakes</p><b>from ₹800 / kg</b></div>
+    <div class="card"><h3>Eggless Cakes</h3><p>All flavours available eggless</p><b>from ₹550 / kg</b></div>
+    <div class="card"><h3>Cupcakes & Pastries</h3><p>Box of 6 or 12</p><b>from ₹300 / box</b></div>
+    <div class="card"><h3>Fruit & Cheesecakes</h3><p>Fresh fruit, blueberry, strawberry</p><b>from ₹700 / kg</b></div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Gallery</h2><div class="line"></div>
+  <div class="gallery">
+    <div style="background-image:url(images/cake1.jpg)"><span>🍰</span></div>
+    <div style="background-image:url(images/cake2.jpg)"><span>🎂</span></div>
+    <div style="background-image:url(images/cake3.jpg)"><span>🧁</span></div>
+    <div style="background-image:url(images/cake4.jpg)"><span>🍓</span></div>
+    <div style="background-image:url(images/cake5.jpg)"><span>🍫</span></div>
+    <div style="background-image:url(images/cake6.jpg)"><span>🎉</span></div>
+  </div>
+</section>
+
+<section id="reviews" class="section alt">
+  <h2>Customer Reviews</h2><div class="line"></div>
+  <div class="grid cards">
+    <blockquote class="card">“The cake was so fresh and tasted amazing!”<cite>····· Customer Name</cite></blockquote>
+    <blockquote class="card">“Beautiful design, exactly what I wanted.”<cite>····· Customer Name</cite></blockquote>
+    <blockquote class="card">“On-time delivery and great taste. Will order again.”<cite>····· Customer Name</cite></blockquote>
+  </div>
+</section>
+
+<section id="order" class="section">
+  <h2>Order Your Cake</h2><div class="line"></div>
+  <p class="note">Fill the form and tap the button. Your order opens in WhatsApp.</p>
+  <form class="form" id="orderForm">
+    <input name="name" placeholder="Your name" required>
+    <input name="phone" placeholder="Phone number" required>
+    <select name="type" required>
+      <option value="">Cake type</option>
+      <option>Birthday Cake</option><option>Wedding Cake</option><option>Custom / Photo Cake</option>
+      <option>Eggless Cake</option><option>Cupcakes / Pastries</option><option>Other</option>
+    </select>
+    <input name="flavour" placeholder="Flavour (chocolate, vanilla...)">
+    <input name="weight" placeholder="Weight (e.g. 1 kg)">
+    <input name="date" type="date" required>
+    <textarea name="msg" rows="4" placeholder="Message on cake, design ideas, delivery address"></textarea>
+    <button class="btn" type="submit">Send Order on WhatsApp</button>
+  </form>
+  <p class="note">Phone: <a href="tel:+919881879858">+91 98818 79858</a><br>Email: <a href="mailto:chetansonkusale2@gmail.com">chetansonkusale2@gmail.com</a></p>
+</section>
+
+<section id="location" class="section alt">
+  <h2>Location</h2><div class="line"></div>
+  <p class="note">[Edit: add your shop address here]</p>
+  <iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Nagpur+Maharashtra&output=embed"></iframe>
+</section>
+
+<footer>© <span id="y"></span> Cake Queen. All rights reserved.</footer>
+
+<div class="float">
+  <a class="wa" href="https://wa.me/919881879858" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="call" href="tel:+919881879858">Call</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
